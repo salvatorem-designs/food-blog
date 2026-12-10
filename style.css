@@ -2,20 +2,45 @@ nav {
     padding: 10px;
 }
 
+nav,
+nav ul {
+    display: flex;
+    gap: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    border-bottom: 2px solid orangered;
+}
+
 .logo {
     width: 50px;
     background-color: deepskyblue;
 }
 
 header {
-    padding: 25px;
+    height: 250px;
     background-image: url(./images/immagine-background.jpg);
     background-size: cover;
     background-position: center 20%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 h1 {
     font-size: 70px;
+    margin: 0;
 }
 
 h2 {
@@ -27,8 +52,18 @@ a:hover {
     color: white;
 }
 
+.article-section {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
 article {
-    width: 750px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 article p {
@@ -37,5 +72,15 @@ article p {
 }
 
 article img {
-    width: 100%;
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.footer-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px;
 }
